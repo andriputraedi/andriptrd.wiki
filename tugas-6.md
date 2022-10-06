@@ -1,1 +1,8 @@
-1.Sejarah "Hello word" adalah Orang yang pertama kali menulis program Hello World adalah Brian Kernighan[1](https://www.petanikode.com/hello-world/#fn:1). Ketika itu, beliau menulis dokumentasi untuk bahasa pemrograman BCPL (Basic Combined Programming Language) dan memberikan contoh program Hello World
+1.Sejarah "Hello word" adalah Orang yang pertama kali menulis program Hello World adalah Brian Kernighan Ketika itu, beliau menulis dokumentasi untuk bahasa pemrograman BCPL (Basic Combined Programming Language) dan memberikan contoh program Hello World.Setelah bahasa pemrograman [C] bahasa pemrograman BCPL selanjutnya dikenal dengan bahasa B.
+Kadang bahasa BCPL dibuat menjadi bahan lelucon dengan merubah kepanjangan BCPL menjadi “Before C Programming Language” (Bahasa Pemrograman Sebelum C).Seperti yang sudah kita ketahui bersama, program Hello World pertama kali diperkenalkan pada dokumentasi/tutorial bahasa pemrograman B.
+Dokumentasi tersebut terbit pada tahun 1972.
+Jadi, program Hello World pertama kali muncul di dunia pada tahun 1972.
+2.Fungsi print pada python adalah sebuah fungsi yang digunakan untuk memunculkan output yang ingin kita print pada console.
+3.fungsi Python yang digunakan untuk mencetak. Di Python untuk mencetak cukup gunakan fungsi print() , dimana sesuatu yang akan dicetak harus diletakkan diantara kurung buka dan kurung tutup, bahkan di Python versi 2.x Anda tidak harus menggunakan tanda kurung kurawal, cukup pisahkan dengan spasi.Jika ingin mencetak tipe data String langsung, Anda harus memasukanya ke dalam tanda kutip terlebih dahulu. sehingga akan mencetak kata "Hello Word"
+4. a. python nama file (.py)
+   b. visual studio code klik run yang ada di pojok kanan
