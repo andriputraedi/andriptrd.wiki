@@ -1,1 +1,1 @@
-Welcome to the andriptrd wiki!
+1.Sejarah "Hello word" adalah Orang yang pertama kali menulis program Hello World adalah Brian Kernighan[1](https://www.petanikode.com/hello-world/#fn:1). Ketika itu, beliau menulis dokumentasi untuk bahasa pemrograman BCPL (Basic Combined Programming Language) dan memberikan contoh program Hello World
