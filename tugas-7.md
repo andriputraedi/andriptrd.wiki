@@ -1,0 +1,2 @@
+1. Pada versi sebelumnya, ketika terdapat error dalam code yang kita kerjakan, error message hanya menampilkan penjelasan error secara general dan nomor line yang seringkali tidak akurat. Namun dengan versi 3.10.0, pengguna dapat melihat deskripsi error yang lebih spesifik, posisi error dan nomor line yang akurat. 
+2.
